@@ -1,0 +1,70 @@
+.divOtp > div {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  margin-top: 25px;
+  direction: ltr;
+}
+
+.divOtp > div input {
+  border: 1.5px solid #585858a8;
+  min-width: 53px;
+  height: 56px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+  background-color: transparent;
+  font-size: 24px;
+  color: #505050;
+  outline: none;
+}
+
+.divOtp > div input::before {
+  content: "";
+  height: 2px;
+  width: 23px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%);
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  -o-transform: translateY(-50%);
+}
+
+@media (max-width: 600px) {
+  .divOtp > div {
+    gap: 24px;
+  }
+
+  .divOtp > div input {
+    min-width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    background-color: transparent;
+    font-size: 18.39px;
+  }
+}
+
+body.dark .divOtp > div input {
+  border: 1.5px solid #ffffffa8;
+  color: #fff;
+}
+
+body.dark .divOtp > div input::before {
+  background-color: #d9d9d9;
+}
+
+@media (max-width: 600px) {
+  body.dark .divOtp > div input {
+    border: 1px solid #ffffffa8;
+  }
+}

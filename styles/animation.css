@@ -1,0 +1,224 @@
+.shadow-swiper .swiper {
+  padding-bottom: 45px;
+  padding-top: 45px;
+}
+
+.container-pagination .swiper .swiper-pagination-bullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  background-color: #e4e4e4;
+  opacity: 100;
+  /* margin: 0px; */
+  margin: 0px 5px;
+}
+
+.container-pagination .swiper .swiper-pagination-bullet-active {
+  background-color: #ffffff;
+  width: 8px;
+  height: 8px;
+  position: relative;
+  outline: 1px solid #fff;
+  outline-offset: 3px;
+  margin: 5px 5px 0px 5px;
+}
+
+.swiper-pagination-blue .swiper {
+  padding-bottom: 40px;
+}
+
+.swiper-pagination-blue .swiper .swiper-pagination-bullet {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  background-color: #2860e633;
+  opacity: 100;
+}
+
+.swiper-pagination-blue .swiper .swiper-pagination-bullet-active {
+  background-color: #2860e6;
+  width: 31px;
+  height: 7px;
+  position: relative;
+  border-radius: 5px;
+}
+
+.swiper-pagination-right .swiper {
+  padding-bottom: 27px;
+}
+
+.swiper-pagination-right .swiper-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+}
+
+body.dark .swiper-pagination-blue .swiper .swiper-pagination-bullet {
+  background-color: #ffffff33;
+}
+
+body.dark .swiper-pagination-blue .swiper .swiper-pagination-bullet-active {
+  background-color: #fff;
+}
+
+.swiper-pagination-blue-dark .swiper {
+  padding-bottom: 30px;
+}
+
+.swiper-pagination-blue-dark .swiper .swiper-pagination-bullet {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  background-color: #2860e633;
+  opacity: 100;
+}
+
+.swiper-pagination-blue-dark .swiper .swiper-pagination-bullet-active {
+  background-color: #2860e6;
+  width: 31px;
+  height: 7px;
+  position: relative;
+  border-radius: 5px;
+}
+
+body.dark .swiper-pagination-blue-dark .swiper .swiper-pagination-bullet {
+  background-color: ffffff33;
+}
+
+body.dark
+  .swiper-pagination-blue-dark
+  .swiper
+  .swiper-pagination-bullet-active {
+  background-color: #2860e6;
+}
+
+.container-pagination .swiper-pagination {
+  transform: translateY(-10px);
+  -webkit-transform: translateY(-10px);
+  -moz-transform: translateY(-10px);
+  -ms-transform: translateY(-10px);
+  -o-transform: translateY(-10px);
+}
+
+.marque-slider .swiper-wrapper {
+  -webkit-transition-timing-function: linear !important;
+  transition-timing-function: linear !important;
+}
+
+.marque-slider .swiper-slide {
+  width: 212px;
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+}
+
+.slider-our-companions .swiper-slide {
+  width: 199px;
+}
+
+.swiper-types-btn .swiper-slide {
+  width: 140px;
+}
+
+.swiper-compony-list .swiper-slide {
+  width: 150px;
+}
+
+.swiper-newDrop .swiper-slide {
+  width: 400px;
+}
+
+.swiper-tokens-list .swiper-slide {
+  width: 101px;
+}
+
+.swiper-tokens-list .swiper-slide {
+  width: 101px;
+}
+
+.swiper-new-courrency .swiper-slide {
+  width: 209px;
+}
+
+.swiper-comments .swiper-slide {
+  width: 664px;
+}
+
+.swiper-compony-list .swiper-slide {
+  width: 120px;
+  height: 75px;
+  text-align: center;
+  font-size: 33px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.slider-vertical .swiper {
+  height: 100% !important;
+  max-height: 518px;
+}
+
+.slider-vertical .swiper-slide {
+  height: 33% !important;
+}
+
+@media (max-width: 640px) {
+  .swiper-types-btn .swiper-slide {
+    width: 64px;
+  }
+
+  .swiper-newDrop .swiper-slide {
+    width: 257px;
+  }
+  .swiper-tokens-list .swiper-slide {
+    width: 30px;
+  }
+  .swiper-new-courrency .swiper-slide {
+    width: 198px;
+  }
+
+  .container-pagination .swiper .swiper-pagination-bullet {
+    margin: 0px 9px;
+  }
+  .slider-our-companions .swiper-slide {
+    width: 142px;
+  }
+  .shadow-swiper .swiper {
+    padding-bottom: 32px;
+    padding-top: 32px;
+  }
+  .marque-slider .swiper-slide {
+    width: 80px;
+  }
+  .slider-vertical .swiper {
+    height: 100% !important;
+    max-height: 335px;
+  }
+
+  .swiper-pagination-blue .swiper .swiper-pagination-bullet {
+    margin: 0px 3px !important;
+  }
+}
+/* // */
+
+.swiper-slider-new-services .swiper {
+  padding: 0px !important;
+  margin: 0px !important;
+}

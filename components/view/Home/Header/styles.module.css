@@ -1,0 +1,10 @@
+.timeLine {
+  animation: timeLine 5.8s linear infinite;
+  -webkit-animation: timeLine 5.3s linear infinite;
+}
+
+@keyframes timeLine {
+  to {
+    width: 100%;
+  }
+}

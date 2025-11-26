@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /public/
+
+Sitemap: https://ariapay.me/sitemap.xml
